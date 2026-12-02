@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ЛАЗУРЬ — одежда в оттенках неба</title>
+<meta name="description" content="ЛАЗУРЬ — небольшой бренд базовой одежды. Капсулы из плотных натуральных тканей в оттенках от ледяного голубого до полуночного синего.">
+<meta name="theme-color" content="#0B2742">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ЛАЗУРЬ — одежда в оттенках неба">
+<meta property="og:description" content="Капсула из вещей, которые не спорят друг с другом: чистые линии, плотные ткани и один цвет.">
+<meta property="og:image" content="images/hero-store.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip" href="#catalog">Перейти к каталогу</a>
+
+<header class="header" id="header">
+  <div class="wrap header__in">
+    <a class="logo" href="#top" aria-label="ЛАЗУРЬ — на главную">
+      <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M16 3c5 6.2 8.2 10.4 8.2 14.2A8.2 8.2 0 0 1 16 25.4a8.2 8.2 0 0 1-8.2-8.2C7.8 13.4 11 9.2 16 3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+        <path d="M12.4 17.6a3.7 3.7 0 0 0 3.6 3.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      <span class="logo__text">ЛАЗУРЬ</span>
+    </a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#catalog">Каталог</a>
+      <a href="#look">Капсула</a>
+      <a href="#about">О бренде</a>
+      <a href="#services">Доставка</a>
+    </nav>
+
+    <div class="header__actions">
+      <button class="icon-btn" type="button" aria-label="Поиск" data-toast="Поиск скоро появится — пока смотрите каталог">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+      <button class="cart" type="button" aria-label="Корзина" data-toast="В корзине пока пусто">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1.6 1.6 0 0 1-1.6 1.4H7.8a1.6 1.6 0 0 1-1.6-1.4L5 8Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 8V6.4a3 3 0 0 1 6 0V8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <span class="cart__count" id="cartCount" data-empty="true">0</span>
+      </button>
+      <button class="burger" type="button" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" hidden>
+  <nav aria-label="Мобильная навигация">
+    <a href="#catalog">Каталог</a>
+    <a href="#look">Капсула</a>
+    <a href="#about">О бренде</a>
+    <a href="#services">Доставка</a>
+    <a href="#subscribe">Подписка</a>
+  </nav>
+  <p class="mobile-menu__note">Бесплатная доставка от 7 000&nbsp;₽ · Возврат 30 дней</p>
+</div>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero__bg" role="img" aria-label="Интерьер магазина ЛАЗУРЬ: рейлы с одеждой в синих тонах"></div>
+    <div class="hero__veil"></div>
+    <div class="wrap hero__in">
+      <p class="eyebrow eyebrow--light" data-reveal>Новая коллекция · Зима 2026</p>
+      <h1 class="hero__title" id="heroTitle" data-reveal>
+        Синий —<br>
+        <em>новый</em> базовый
+      </h1>
+      <p class="hero__lead" data-reveal>
+        Капсула из вещей, которые не спорят друг с другом:
+        чистые линии, плотные ткани и один цвет — от ледяного до полуночного.
+      </p>
+      <div class="hero__cta" data-reveal>
+        <a class="btn btn--light" href="#catalog">Смотреть каталог</a>
+        <a class="btn btn--ghost-light" href="#look">Как собрать капсулу</a>
+      </div>
+      <ul class="hero__notes" data-reveal>
+        <li>Бесплатная доставка от 7 000&nbsp;₽</li>
+        <li>Возврат 30 дней</li>
+        <li>Малые партии</li>
+      </ul>
+    </div>
+    <div class="hero__scroll" aria-hidden="true"><span></span></div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>Плотный хлопок 240 г/м²</span><i>·</i>
+      <span>Оттенки от ледяного до полуночного</span><i>·</i>
+      <span>Шьём в Петербурге малыми партиями</span><i>·</i>
+      <span>Бесплатная доставка от 7 000 ₽</span><i>·</i>
+      <span>Плотный хлопок 240 г/м²</span><i>·</i>
+      <span>Оттенки от ледяного до полуночного</span><i>·</i>
+      <span>Шьём в Петербурге малыми партиями</span><i>·</i>
+      <span>Бесплатная доставка от 7 000 ₽</span><i>·</i>
+    </div>
+  </div>
+
+  <section class="section" id="catalog" aria-labelledby="catalogTitle">
+    <div class="wrap">
+      <div class="section__head">
+        <div>
+          <p class="eyebrow">Каталог</p>
+          <h2 class="h2" id="catalogTitle">Избранное из капсулы</h2>
+        </div>
+        <p class="section__note">Шесть вещей, с которых проще всего начать.<br>Вся капсула — 24 позиции.</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="Фильтр по категориям">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">Все</button>
+        <button class="chip" type="button" data-filter="outer" aria-pressed="false">Верхняя одежда</button>
+        <button class="chip" type="button" data-filter="knit" aria-pressed="false">Трикотаж</button>
+        <button class="chip" type="button" data-filter="tee" aria-pressed="false">Футболки</button>
+      </div>
+
+      <ul class="grid" id="productGrid">
+        <li class="card" data-cat="tee" data-reveal>
+          <div class="card__media">
+            <img src="images/p-tee-basic.jpg" alt="Белая футболка свободного кроя на модели" loading="lazy" width="1000" height="1250">
+            <span class="badge">Хит</span>
+            <button class="add" type="button" data-add="Футболка «Классик»">В корзину</button>
+          </div>
+          <div class="card__meta">
+            <div>
+              <h3 class="card__name">Футболка «Классик»</h3>
+              <p class="card__cat">Хлопок 240 г/м²</p>
+            </div>
+            <p class="card__price">4 900&nbsp;₽</p>
+          </div>
+          <div class="dots" aria-label="Цвета: молочный, ледяной, ночной">
+            <i style="--c:#F4F1EA"></i><i style="--c:#CADDEE"></i><i style="--c:#16283C"></i>
+          </div>
+        </li>
+
+        <li class="card" data-cat="tee" data-reveal>
+          <div class="card__media">
+            <img src="images/p-tee-art.jpg" alt="Белая футболка с синим принтом" loading="lazy" width="1000" height="1250">
+            <span class="badge badge--new">Новое</span>
+            <button class="add" type="button" data-add="Футболка «Original»">В корзину</button>
+          </div>
+          <div class="card__meta">
+            <div>
+              <h3 class="card__name">Футболка «Original»</h3>
+              <p class="card__cat">Принт в два цвета</p>
+            </div>
+            <p class="card__price">5 400&nbsp;₽</p>
+          </div>
+          <div class="dots" aria-label="Цвета: молочный, лазурный">
+            <i style="--c:#F4F1EA"></i><i style="--c:#2E70C8"></i>
+          </div>
+        </li>
+
+        <li class="card" data-cat="knit" data-reveal>
+          <div class="card__media">
+            <img src="images/p-knit.jpg" alt="Вязаная накидка из светлого волокна на плечиках" loading="lazy" width="1000" height="1250">
+            <button class="add" type="button" data-add="Кардиган «Лён»">В корзину</button>
+          </div>
+          <div class="card__meta">
+            <div>
+              <h3 class="card__name">Кардиган «Лён»</h3>
+              <p class="card__cat">Лён и меринос</p>
+            </div>
+            <p class="card__price">14 900&nbsp;₽</p>
+          </div>
+          <div class="dots" aria-label="Цвета: песочный, туман">
+            <i style="--c:#DCCBB4"></i><i style="--c:#B9C7D4"></i>
+          </div>
+        </li>
+
+        <li class="card" data-cat="outer" data-reveal>
+          <div class="card__media">
+            <img src="images/p-leather.jpg" alt="Чёрная кожаная куртка на вешалке" loading="lazy" width="1000" height="1250">
+            <button class="add" type="button" data-add="Куртка «Миднайт»">В корзину</button>
+          </div>
+          <div class="card__meta">
+            <div>
+              <h3 class="card__name">Куртка «Миднайт»</h3>
+              <p class="card__cat">Кожа растительного дубления</p>
+            </div>
+            <p class="card__price">46 000&nbsp;₽</p>
+          </div>
+          <div class="dots" aria-label="Цвета: ночной, графит">
+            <i style="--c:#14181D"></i><i style="--c:#4B5560"></i>
+          </div>
+        </li>
+
+        <li class="card" data-cat="outer" data-reveal>
+          <div class="card__media">
+            <img src="images/p-parka.jpg" alt="Оливковая парка на модели в городе" loading="lazy" width="1000" height="1250">
+            <button class="add" type="button" data-add="Парка «Северная»">В корзину</button>
+          </div>
+          <div class="card__meta">
+            <div>
+              <h3 class="card__name">Парка «Северная»</h3>
+              <p class="card__cat">Мембрана, до −15 °C</p>
+            </div>
+            <p class="card__price">32 000&nbsp;₽</p>
+          </div>
+          <div class="dots" aria-label="Цвета: олива, туман">
+            <i style="--c:#6B7154"></i><i style="--c:#A9BCCB"></i>
+          </div>
+        </li>
+
+        <li class="card" data-cat="outer" data-reveal>
+          <div class="card__media">
+            <img src="images/p-coat.jpg" alt="Женщина в кэмел-пальто с поясом на каменной лестнице" loading="lazy" width="1000" height="1250">
+            <span class="badge badge--new">Новое</span>
+            <button class="add" type="button" data-add="Пальто «Кэмел»">В корзину</button>
+          </div>
+          <div class="card__meta">
+            <div>
+              <h3 class="card__name">Пальто «Кэмел»</h3>
+              <p class="card__cat">Шерсть с кашемиром</p>
+            </div>
+            <p class="card__price">38 500&nbsp;₽</p>
+          </div>
+          <div class="dots" aria-label="Цвета: кэмел, дымчатый синий">
+            <i style="--c:#C7A583"></i><i style="--c:#8AA4BC"></i>
+          </div>
+        </li>
+      </ul>
+
+      <p class="empty" id="emptyState" hidden>В этой категории пока пусто — загляните в другие.</p>
+    </div>
+  </section>
+
+  <section class="section section--look" id="look" aria-labelledby="lookTitle">
+    <div class="wrap look">
+      <div class="look__text" data-reveal>
+        <p class="eyebrow">Капсула</p>
+        <h2 class="h2" id="lookTitle">Пять вещей,<br>которые работают вместе</h2>
+        <p class="lead">
+          Мы не делаем коллекции по сезонам в привычном смысле. Вместо этого — набор
+          из пяти форм, которые сочетаются между собой в любом порядке: 25 комплектов
+          из одной вешалки.
+        </p>
+        <ol class="steps">
+          <li><span>01</span> Один силуэт — свободный, но собранный.</li>
+          <li><span>02</span> Одна палитра — синий, серый, молочный.</li>
+          <li><span>03</span> Одна ткань-основа — плотный хлопок и шерсть.</li>
+        </ol>
+        <a class="link-arrow" href="#catalog">Собрать свой набор <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="look__media" data-reveal>
+        <div class="look__collage">
+          <figure class="look__fig look__fig--main">
+            <img src="images/look-1.jpg" alt="Рейл со светлой одеждой в ателье" loading="lazy" width="900" height="1200">
+          </figure>
+          <figure class="look__fig look__fig--sub">
+            <img src="images/look-2.jpg" alt="Одежда на вешалках крупным планом" loading="lazy" width="900" height="900">
+          </figure>
+        </div>
+        <p class="look__caption">Съёмка капсулы «Зима 2026» · Санкт-Петербург</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="about">
+        <div data-reveal>
+          <p class="eyebrow eyebrow--light">О бренде</p>
+          <h2 class="h2 h2--light" id="aboutTitle">Небольшое ателье,<br>которое выросло в бренд</h2>
+        </div>
+        <blockquote class="about__quote" data-reveal>
+          «Хорошая вещь не должна кричать. Ей достаточно быть <em>правильного оттенка</em>
+          и правильной плотности».
+          <cite>Анна Лазурная, основательница</cite>
+        </blockquote>
+      </div>
+
+      <dl class="stats">
+        <div data-reveal><dt>12 лет</dt><dd>шьём в Петербурге</dd></div>
+        <div data-reveal><dt>100%</dt><dd>натуральные ткани</dd></div>
+        <div data-reveal><dt>2</dt><dd>собственных производства</dd></div>
+        <div data-reveal><dt>30 дней</dt><dd>на возврат без вопросов</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section__head">
+        <div>
+          <p class="eyebrow">Сервис</p>
+          <h2 class="h2" id="servicesTitle">Доставка и возврат</h2>
+        </div>
+        <p class="section__note">Отправляем в день заказа, если оформить до 15:00.</p>
+      </div>
+      <ul class="services">
+        <li data-reveal>
+          <span class="services__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M2 7h11v9H2z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M13 10h4.6l3.4 3.6V16h-8z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="1.8" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="18" r="1.8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </span>
+          <h3>Доставка</h3>
+          <p>СДЭК и Boxberry по России — 1–4 дня. Курьер по Москве и Петербургу — в день заказа.</p>
+          <p class="services__small">Бесплатно от 7 000 ₽</p>
+        </li>
+        <li data-reveal>
+          <span class="services__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 1 2.6 5.9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M4 19v-4.5h4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <h3>Возврат</h3>
+          <p>30 дней на примерку дома. Вещь вернулась — деньги пришли в течение трёх дней.</p>
+          <p class="services__small">Обратная доставка за наш счёт</p>
+        </li>
+        <li data-reveal>
+          <span class="services__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.1A8 8 0 1 1 20 12Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9 11.5h6M9 14.5h4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </span>
+          <h3>Подбор размера</h3>
+          <p>Напишите рост и привычный размер — ответим, какую вещь брать, за пару минут.</p>
+          <p class="services__small">Каждый день, 10:00–21:00</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--subscribe" id="subscribe" aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="subscribe" data-reveal>
+        <div>
+          <p class="eyebrow eyebrow--light">Письма</p>
+          <h2 class="h2 h2--light" id="subTitle">Одно письмо в месяц</h2>
+          <p class="subscribe__lead">Новые капсулы, остатки размеров и разборы гардероба. Без «горящих скидок».</p>
+        </div>
+        <form class="subscribe__form" id="subForm" novalidate>
+          <label class="sr-only" for="email">Электронная почта</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+          <button class="btn btn--light" type="submit">Подписаться</button>
+          <p class="subscribe__hint" id="subHint">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <span class="logo__text logo__text--light">ЛАЗУРЬ</span>
+        <p>Базовая одежда в оттенках неба.<br>Санкт-Петербург, с 2014 года.</p>
+      </div>
+      <nav class="footer__cols" aria-label="Навигация в подвале">
+        <div>
+          <h4>Магазин</h4>
+          <a href="#catalog">Каталог</a>
+          <a href="#look">Капсула</a>
+          <a href="#catalog">Подарочные карты</a>
+        </div>
+        <div>
+          <h4>Компания</h4>
+          <a href="#about">О бренде</a>
+          <a href="#services">Производство</a>
+          <a href="#subscribe">Журнал</a>
+        </div>
+        <div>
+          <h4>Помощь</h4>
+          <a href="#services">Доставка</a>
+          <a href="#services">Возврат</a>
+          <a href="#services">Таблица размеров</a>
+        </div>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <p>© <span id="year">2026</span> ЛАЗУРЬ. Демонстрационный сайт.</p>
+      <p>Фотографии — Unsplash. Вёрстка — Hermes.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js" defer></script>
+</body>
+</html>
