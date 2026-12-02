@@ -217,7 +217,8 @@ ul,ol{padding:0; list-style:none}
 }
 .hero__title em{
   font-family:var(--serif); font-style:italic; font-weight:500;
-  letter-spacing:-.01em; color:var(--blue-soft);
+  letter-spacing:-.01em; color:#A3CAF2;
+  text-shadow:0 2px 24px rgba(8,25,43,.45);
 }
 .hero__lead{
   font-size:clamp(1rem, 1.5vw, 1.16rem);
