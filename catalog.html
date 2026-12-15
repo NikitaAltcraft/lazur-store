@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Футболка «Классик» — ЛАЗУРЬ</title>
+<meta name="description" content="Футболка «Классик» из плотного хлопка — базовая вещь гардероба от бренда ЛАЗУРЬ.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<style>
+  .product{padding-block:clamp(40px, 6vw, 72px) clamp(64px, 9vw, 110px)}
+  .crumbs{display:flex; gap:10px; align-items:center; color:var(--muted); font-size:.86rem; margin-bottom:36px}
+  .crumbs a:hover{color:var(--blue)}
+  .crumbs span{opacity:.45}
+  .product__grid{display:grid; grid-template-columns:minmax(0, 1.15fr) minmax(320px, .85fr); gap:clamp(32px, 6vw, 88px); align-items:start}
+  .product__media{position:relative; background:var(--sky-2); border:1px solid rgba(8,25,43,.06); overflow:hidden}
+  .product__media img{width:100%; aspect-ratio:4/4.6; object-fit:cover}
+  .product__badge{position:absolute; left:20px; top:20px; background:#fff; padding:7px 12px; font-size:.7rem; letter-spacing:.14em; text-transform:uppercase; font-weight:600; color:var(--blue)}
+  .product__info{padding-top:6px}
+  .product__info h1{font-size:clamp(2rem, 4vw, 3.1rem); line-height:1.02; letter-spacing:-.035em; font-weight:800; margin-bottom:18px}
+  .product__desc{color:var(--muted); max-width:42ch; margin-bottom:30px}
+  .product__price{font-size:1.65rem; font-weight:800; letter-spacing:-.02em; margin-bottom:26px}
+  .product__price small{font-size:.9rem; color:var(--muted); font-weight:500; margin-left:10px}
+  .sizes{display:flex; gap:8px; margin-bottom:28px}
+  .sizes span{width:44px; height:44px; display:grid; place-items:center; border:1px solid var(--line); font-size:.86rem; font-weight:600; color:var(--ink)}
+  .sizes span.is-active{border-color:var(--ink); background:var(--ink); color:#fff}
+  .buy button{width:100%; border:0; background:var(--blue); color:#fff; padding:17px 24px; font-weight:700; font-size:1rem; letter-spacing:.01em; transition:background .2s var(--ease)}
+  .buy button:hover{background:var(--navy)}
+  .product__notes{display:flex; flex-direction:column; gap:10px; margin-top:24px; color:var(--muted); font-size:.9rem}
+  .product__notes li{display:flex; gap:10px; align-items:center}
+  .product__notes li::before{content:""; width:5px; height:5px; border-radius:50%; background:var(--blue); flex:none}
+  @media (max-width:800px){ .product__grid{grid-template-columns:1fr} }
+</style>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="wrap header__in">
+    <a class="logo" href="index.html" aria-label="ЛАЗУРЬ — на главную">
+      <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M16 3c5 6.2 8.2 10.4 8.2 14.2A8.2 8.2 0 0 1 16 25.4a8.2 8.2 0 0 1-8.2-8.2C7.8 13.4 11 9.2 16 3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+        <path d="M12.4 17.6a3.7 3.7 0 0 0 3.6 3.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      <span class="logo__text">ЛАЗУРЬ</span>
+    </a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="index.html#catalog">Каталог</a>
+      <a href="index.html#look">Капсула</a>
+      <a href="index.html#about">О бренде</a>
+      <a href="index.html#services">Доставка</a>
+    </nav>
+
+    <div class="header__actions">
+      <button class="cart" type="button" aria-label="Корзина">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1.6 1.6 0 0 1-1.6 1.4H7.8a1.6 1.6 0 0 1-1.6-1.4L5 8Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 8V6.4a3 3 0 0 1 6 0V8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <span class="cart__count" data-empty="true">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="product">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Хлебные крошки">
+      <a href="index.html">Главная</a>
+      <span>/</span>
+      <a href="index.html#catalog">Каталог</a>
+      <span>/</span>
+      <span>Футболка «Классик»</span>
+    </nav>
+
+    <div class="product__grid">
+      <div class="product__media">
+        <span class="product__badge">Новинка</span>
+        <img src="images/p-tee-basic.jpg" alt="Футболка «Классик» в оттенке «Ледяной»" width="900" height="1035">
+      </div>
+
+      <div class="product__info">
+        <p class="eyebrow">Базовая коллекция</p>
+        <h1>Футболка «Классик»</h1>
+        <p class="product__desc">Плотный хлопок 240 г/м², прямой крой и мягкая резинка на горловине. Универсальная вещь, которая хорошо смотрится и сама по себе, и в многослойных образах.</p>
+        <p class="product__price">1 490 ₽ <small>в наличии</small></p>
+
+        <div class="sizes" aria-label="Доступные размеры">
+          <span>S</span><span class="is-active">M</span><span>L</span><span>XL</span>
+        </div>
+
+        <div class="buy">
+          <button>Добавить в корзину</button>
+        </div>
+
+        <ul class="product__notes">
+          <li>Бесплатная доставка от 7 000 ₽</li>
+          <li>Возврат и обмен в течение 30 дней</li>
+          <li>Отправим в день заказа</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__bottom">
+      <p>© 2026 ЛАЗУРЬ. Демонстрационный сайт.</p>
+      <p>Фотографии — Unsplash. Вёрстка — Hermes.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
